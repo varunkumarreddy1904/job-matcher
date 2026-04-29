@@ -1,0 +1,30 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# volumes — keep dirs, ignore contents
+volumes/faiss/*
+volumes/models/*
+!volumes/faiss/.gitkeep
+!volumes/models/.gitkeep
+
+# tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# data
+data/

@@ -1,0 +1,22 @@
+20:25:24 [32m[INFO][0m [-] faiss.loader: Loading faiss with AVX2 support.
+20:25:24 [32m[INFO][0m [-] faiss.loader: Successfully loaded faiss with AVX2 support.
+20:25:26 [32m[INFO][0m [-] app.engine.ranker: Ranker loaded model v1_20260427_111046 with confidence_threshold=0.10
+INFO:     Started server process [13124]
+INFO:     Waiting for application startup.
+20:25:26 [32m[INFO][0m [-] app.main: Starting job-matcher API env=dev
+20:25:26 [32m[INFO][0m [-] app.engine.retrieval: Loaded FAISS index from ./volumes/faiss/index.bin with 502 vectors
+20:25:26 [32m[INFO][0m [-] app.engine.embeddings: Loading embedding model all-MiniLM-L6-v2 (this may take a while on first run)...
+20:25:33 [32m[INFO][0m [-] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+20:25:33 [32m[INFO][0m [-] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+20:25:37 [32m[INFO][0m [-] app.engine.embeddings: Embedding model loaded.
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|##########| 1/1 [00:00<00:00, 38.31it/s]
+20:25:37 [32m[INFO][0m [-] app.main: ingestion concurrency limit: 5
+20:25:37 [32m[INFO][0m [-] app.workers.retrain_trigger: Retrain trigger worker started, polling every 60s
+20:25:37 [32m[INFO][0m [-] app.workers.faiss_snapshot: Started FAISS snapshot worker, interval=300s
+INFO:     Application startup complete.
+ERROR:    [Errno 10048] error while attempting to bind on address ('127.0.0.1', 8000): only one usage of each socket address (protocol/network address/port) is normally permitted
+INFO:     Waiting for application shutdown.
+20:25:37 [32m[INFO][0m [-] app.main: Shutting down job-matcher API
+20:25:37 [32m[INFO][0m [-] app.workers.faiss_snapshot: Stopping FAISS snapshot worker...
+20:25:37 [32m[INFO][0m [-] app.workers.faiss_snapshot: Forcing final FAISS snapshot on shutdown...
+INFO:     Application shutdown complete.
